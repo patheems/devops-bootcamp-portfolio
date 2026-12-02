@@ -40,3 +40,6 @@ appsettings.*.local.json
 /module-07-containers-docker/postgres-data/
 /module-07-containers-docker/mongodb-data/
 /module-07-containers-docker/mongo-data/
+
+# Module 8 course code lives in its own GitHub repos
+module-08-build-automation/course-code/
