@@ -43,3 +43,6 @@ appsettings.*.local.json
 
 # Module 8 course code lives in its own GitHub repos
 module-08-build-automation/course-code/
+
+# Module 9 course code lives in its own GitHub repos
+module-09-aws-services/course-code/
